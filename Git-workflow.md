@@ -36,12 +36,10 @@ yarn prettier:check
 Submit a Pull Request
 
 ```
-git push upstram MY-BRANCH-NAME
+git push origin MY-BRANCH-NAME
 ```
 
 A link will be generated and you will be forwarded to your project on github, do a new code check and then accept the pull request
-
-the [github-actions](https://docs.github.com/en/actions) will execute the [CI](https://github.com/vczb/gamou/actions), if the workflow is completed successfully, Heroku will generate a [review](https://devcenter.heroku.com/articles/github-integration-review-apps) link of your branch
 
 Wait for our approval, or request for review.
 
