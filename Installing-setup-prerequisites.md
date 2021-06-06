@@ -6,11 +6,17 @@ The guide below is valid for Ubuntu 20.4
 
 ---
 
-### First we will install Ruby 3.0
-
-If you prefer or use another system you can follow the official [guide](https://www.ruby-lang.org/en/documentation/installation/)
+### First we will install required libs
 
 Let's do it
+
+```
+$sudo apt install git curl libssl-dev libreadline-dev zlib1g-dev autoconf bison build-essential libyaml-dev libreadline-dev libncurses5-dev libffi-dev libgdbm-dev libpq-dev
+```
+
+### Install Ruby 3.0
+
+If you prefer or use another system you can follow the official [guide](https://www.ruby-lang.org/en/documentation/installation/)
 
 We are going to use [RVM](https://rvm.io/)
 
@@ -41,7 +47,7 @@ $nvm install 14.0.0
 
 ### Installing Yarn
 
-[Website](https://yarnpkg.com/)
+Visit the official [website](https://yarnpkg.com/)
 
 ```
 $curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
@@ -53,10 +59,43 @@ $sudo apt install --no-install-recommends yarn
 
 ### PostgreSQL
 
-[Website](https://www.postgresql.org/)
+If you want more informations got to official [website](https://www.postgresql.org/)
 
 ```
 $sudo apt update
 $sudo apt install postgresql postgresql-contrib
 ```
 
+### Rails 6
+
+We are using [Rails 6.0.0](https://guides.rubyonrails.org/getting_started.html)
+
+Follow this command and install rails globally
+
+```
+gem install rails
+```
+
+Make sure you have the correct version installed.
+
+```
+rails -v
+```
+
+### Bundler 
+
+We need install [Bundler 2.2](https://bundler.io/)
+
+Install it globally
+
+```
+gem install bundler
+```
+
+### Optionally you can use Docker and Composer
+
+Follow the oficial website guide
+
+Installing [docker](https://docs.docker.com/engine/install/ubuntu/)
+
+Installing [composer](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04)
