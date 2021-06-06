@@ -94,7 +94,7 @@ gem install bundler
 
 ### Optionally you can use Docker and Composer
 
-Follow the oficial website guide
+Follow these guides:
 
 Installing [docker](https://docs.docker.com/engine/install/ubuntu/)
 
