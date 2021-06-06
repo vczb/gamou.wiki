@@ -8,7 +8,7 @@
 Build the container
 
 ```
-USER=$(id -u):$(id -g) docker-compose up --build
+docker-compose up --build
 ```
 
 Create a database and run the migrations
