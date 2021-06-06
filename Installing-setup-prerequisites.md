@@ -29,6 +29,8 @@ $rvm install 3.0.0
 
 ### Now we will install Node 14.0
 
+Official [website](https://nodejs.org/en/)
+
 We will use [NVM](https://github.com/nvm-sh/nvm)
 
 ```
@@ -36,3 +38,25 @@ $curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
 $source ~/.profile
 $nvm install 14.0.0
 ```
+
+### Installing Yarn
+
+[Website](https://yarnpkg.com/)
+
+```
+$curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+$echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+$sudo apt update
+$apt list --upgradable
+$sudo apt install --no-install-recommends yarn
+```
+
+### PostgreSQL
+
+[Website](https://www.postgresql.org/)
+
+```
+$sudo apt update
+$sudo apt install postgresql postgresql-contrib
+```
+
