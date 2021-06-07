@@ -11,7 +11,7 @@ The guide below is valid for Ubuntu 20.4
 Let's do it
 
 ```
-$sudo apt install git curl libssl-dev libreadline-dev zlib1g-dev autoconf bison build-essential libyaml-dev libreadline-dev libncurses5-dev libffi-dev libgdbm-dev libpq-dev
+$sudo apt install curl libssl-dev libreadline-dev zlib1g-dev autoconf bison build-essential libyaml-dev libreadline-dev libncurses5-dev libffi-dev libgdbm-dev libpq-dev
 ```
 
 ### Install Ruby 3.0
@@ -63,7 +63,7 @@ If you want more informations got to official [website](https://www.postgresql.o
 
 ```
 $sudo apt update
-$sudo apt install postgresql postgresql-contrib
+$sudo apt install postgresql postgresql-contrib postgresql-client
 ```
 
 ### Rails 6
