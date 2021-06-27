@@ -11,6 +11,7 @@
 - [Awesome Print](https://github.com/awesome-print/awesome_print)
 - [Factory Bot Rails](https://github.com/thoughtbot/factory_bot_rails)
 - [Database cleaner](https://github.com/DatabaseCleaner/database_cleaner)
+- [Rails Controller Testing](https://github.com/rails/rails-controller-testing)
 
 _And other things..._
 
