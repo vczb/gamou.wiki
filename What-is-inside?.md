@@ -1,5 +1,6 @@
 ## This project uses lot of stuff as:
 
+- [Rails Admin](https://github.com/sferik/rails_admin)
 - [RSpec](https://github.com/rspec/rspec-rails)
 - [Devise](https://github.com/heartcombo/devise)
 - [Prettier Ruby](https://github.com/prettier/plugin-ruby)
