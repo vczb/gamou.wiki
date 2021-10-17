@@ -1,5 +1,10 @@
 # Some possible errors and how to fix
 
+
+
+
+### 1) 
+
 **Error:**
 
 If you start the container and these error are happening:
