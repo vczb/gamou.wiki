@@ -1,7 +1,7 @@
 # Dockerizing the application
 
 - Docker version 20.10.5
-- Composer version 1.27.4
+- Composer version 1.29.2
 
 #### On the first run of the application 
 
