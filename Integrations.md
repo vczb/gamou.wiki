@@ -1,0 +1,1 @@
+- [Loyalitty application](https://github.com/vczb/gamou-loyalitty)
