@@ -1,1 +1,1 @@
-- [Loyalitty application](https://github.com/vczb/gamou-loyalitty)
+- [Pontuei App](https://github.com/vczb/pontuei)
