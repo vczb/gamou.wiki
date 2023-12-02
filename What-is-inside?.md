@@ -3,8 +3,6 @@
 - [Rails Admin](https://github.com/sferik/rails_admin)
 - [RSpec](https://github.com/rspec/rspec-rails)
 - [Devise](https://github.com/heartcombo/devise)
-- [Prettier Ruby](https://github.com/prettier/plugin-ruby)
-- [Prettier ERB](https://github.com/adamzapasnik/prettier-plugin-erb)
 - [Simple Form](https://github.com/heartcombo/simple_form)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Font Awesome](https://fontawesome.com/)
