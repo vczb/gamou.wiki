@@ -1,7 +1,6 @@
-# Gamou Loyalty
+# Gamou Pontuei
 
-Gamou Loyalty is a gamification program designed to enhance loyalty through points. It is seamlessly integrated with the [Gamou](https://github.com/vczb/gamou) App, creating a comprehensive ecosystem for user engagement and rewards.
-
+Pontuei is a gamification program designed to enhance loyalty through points.
 ## What is inside?
 
 The project is built using a modern technology stack to ensure a scalable, maintainable, and user-friendly application:
