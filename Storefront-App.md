@@ -1,6 +1,6 @@
-# Gamou Pontuei
+# Storefront App
 
-Pontuei is a gamification program designed to enhance loyalty through points.
+Storefront Apo is a gamification program designed to enhance loyalty through points.
 ## What is inside?
 
 The project is built using a modern technology stack to ensure a scalable, maintainable, and user-friendly application:
